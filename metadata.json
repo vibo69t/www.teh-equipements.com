@@ -1,0 +1,6 @@
+{
+  "name": "TEH Professional Tools",
+  "description": "Exquisite, high-end, and high-performance tools and industrial equipment for modern master craftsman and specialized industries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
